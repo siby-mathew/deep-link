@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "TEAMID.com.solmail.app",
+        "paths": [
+          "/referral/*",
+          "/redirect*",
+          "NOT /api/*",
+          "NOT /*.json"
+        ]
+      }
+    ]
+  }
+}
